@@ -1,0 +1,11 @@
+{
+  "name": "SelForce",
+  "short_name": "SelForce",
+  "description": "SelForce - Application de suivi intelligent des habitudes et de gestion du temps",
+  "start_url": "/selforce-app/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2196F3",
+  "orientation": "portrait-primary"
+}
+
